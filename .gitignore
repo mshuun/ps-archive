@@ -43,3 +43,4 @@ dist/
 # Local PS scratch I/O (uncomment if needed)
 # input.txt
 # output.txt
+.cph/
